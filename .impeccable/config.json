@@ -1,0 +1,26 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-10T09:18:51.334Z",
+        "reason": "Claude, evidence: source-only false positive; rendered detect scans at 1440x900 and 390x844 report no cramped-padding (sections carry 72-120px padding-block via .section); finish reviewer passed the build"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "portfolio-details.html"
+        ],
+        "createdAt": "2026-12-10T09:18:51.615Z",
+        "reason": "Claude, evidence: source-only false positive; rendered detect scans at 1440x900 and 390x844 report no cramped-padding (sections carry 72-120px padding-block via .section); finish reviewer passed the build"
+      }
+    ]
+  }
+}

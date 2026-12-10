@@ -7,6 +7,7 @@
   <title>Hotel ERP Modules · Md. Zahiruddin Aqib</title>
   <meta name="description" content="Case study: the Restaurant, Recipe, Inventory and Fixed Assets modules Md. Zahiruddin Aqib built for the Cubix hotel ERP, also used in CuDine, CuPOS, StockMaster and CuFAM.">
   <meta name="author" content="Md. Zahiruddin Aqib">
+  <meta name="theme-color" content="#fbfcfb">
 
   <!-- Favicons -->
   <link href="assets/img/favicon.png" rel="icon">
@@ -15,217 +16,171 @@
   <!-- Fonts -->
   <link href="https://fonts.googleapis.com" rel="preconnect">
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&display=swap" rel="stylesheet">
 
-  <!-- Vendor CSS Files -->
+  <!-- Vendor CSS (Bootstrap reboot/utilities, icons) -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
 
-  <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
-
-  <!-- =======================================================
-  * Template Name: iPortfolio
-  * Template URL: https://bootstrapmade.com/iportfolio-bootstrap-portfolio-websites-template/
-  * Updated: Jun 29 2024 with Bootstrap v5.3.3
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
 </head>
 
-<body class="portfolio-details-page">
+<body>
 
-  <header id="header" class="header dark-background d-flex flex-column">
-    <i class="header-toggle d-xl-none bi bi-list" aria-label="Toggle navigation"></i>
+  <a href="#main" class="visually-hidden-focusable">Skip to content</a>
 
-    <div class="profile-img">
-      <img src="assets/img/profile-img.jpg" alt="Md. Zahiruddin Aqib" class="img-fluid rounded-circle">
+  <!-- Header: copied from index.html; keep the two in step. -->
+  <header class="site-header">
+    <div class="wrap">
+      <a href="index.html" class="brand">Zahiruddin Aqib</a>
+
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <i class="bi bi-list" aria-hidden="true"></i>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html#work" aria-current="page">Work</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#experience">Experience</a></li>
+          <li><a href="index.html#research">Research</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-profiles">
+        <a href="https://www.linkedin.com/in/zahiruddin-aqib-90561b136/" class="btn btn-line" target="_blank" rel="noopener"><i class="bi bi-linkedin" aria-hidden="true"></i> <span class="btn-label">LinkedIn</span><span class="visually-hidden"> (opens in new tab)</span></a>
+        <a href="https://github.com/Aqib212" class="btn btn-line" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i> <span class="btn-label">GitHub</span><span class="visually-hidden"> (opens in new tab)</span></a>
+      </div>
     </div>
-
-    <a href="index.html" class="logo d-flex align-items-center justify-content-center">
-      <h1 class="sitename">Zahiruddin Aqib</h1>
-    </a>
-    <p class="side-role text-center">Senior Software Engineer</p>
-
-    <div class="social-links text-center">
-      <a href="https://www.linkedin.com/in/zahiruddin-aqib-90561b136/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
-      <a href="https://github.com/Aqib212" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
-      <a href="https://independent.academia.edu/ZahiruddinAqib" target="_blank" rel="noopener" aria-label="Academia.edu"><i class="bi bi-mortarboard"></i></a>
-      <a href="mailto:aqibzahiruddin@gmail.com" aria-label="Email"><i class="bi bi-envelope"></i></a>
-    </div>
-
-    <nav id="navmenu" class="navmenu">
-      <ul>
-        <li><a href="index.html#hero"><i class="bi bi-house navicon"></i> Home</a></li>
-        <li><a href="index.html#about"><i class="bi bi-person navicon"></i> About</a></li>
-        <li><a href="index.html#services"><i class="bi bi-hdd-stack navicon"></i> What I Do</a></li>
-        <li><a href="index.html#stack"><i class="bi bi-code-slash navicon"></i> Tech Stack</a></li>
-        <li><a href="index.html#portfolio" class="active"><i class="bi bi-grid navicon"></i> Projects</a></li>
-        <li><a href="index.html#resume"><i class="bi bi-briefcase navicon"></i> Experience</a></li>
-        <li><a href="index.html#research"><i class="bi bi-journal-text navicon"></i> Research</a></li>
-        <li><a href="index.html#contact"><i class="bi bi-envelope navicon"></i> Contact</a></li>
-      </ul>
-    </nav>
-
   </header>
 
-  <main class="main">
+  <main id="main">
 
-    <!-- Page Title -->
-    <div class="page-title dark-background">
-      <div class="container d-lg-flex justify-content-between align-items-center">
-        <h1 class="mb-2 mb-lg-0">Hotel ERP Modules</h1>
-        <nav class="breadcrumbs">
-          <ol>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="index.html#portfolio">Projects</a></li>
-            <li class="current">Hotel ERP Modules</li>
-          </ol>
-        </nav>
+    <section class="case-hero">
+      <div class="wrap">
+        <a href="index.html#work" class="text-link"><i class="bi bi-arrow-left" aria-hidden="true"></i> All work</a>
+        <h1>Hotel ERP modules</h1>
+
+        <div class="case-intro">
+          <div>
+            <p>At Cubix Technology I design and build the Restaurant (F&amp;B), Recipe, Inventory and Fixed Assets modules of Cubix PMS, the company's hotel management system. Cubix describes the PMS as having 16 purpose-built modules, 36+ connected OTA platforms and 100+ properties.</p>
+            <p>The same modules are reused in Cubix's standalone products: CuDine for restaurants, CuPOS for point of sale, StockMaster for inventory and CuFAM for fixed assets.</p>
+
+            <h2>What I did</h2>
+            <ul>
+              <li>Owned each module across its full lifecycle: architecture, data modelling, development and cloud deployment.</li>
+              <li>Wrote the process flow diagrams, ER diagrams and software requirement specifications before development started.</li>
+              <li>Built the RESTful APIs that connect the modules to other platforms and the MySQL databases.</li>
+              <li>Managed version control, branching strategy and server deployments with Git.</li>
+              <li>Significantly reduced manual processing time for inventory and recipe workflows.</li>
+            </ul>
+          </div>
+
+          <dl class="facts">
+            <div><dt>Company</dt><dd>Cubix Technology Ltd.</dd></div>
+            <div><dt>Role</dt><dd>Senior Executive, Software Development</dd></div>
+            <div><dt>Period</dt><dd>Jun 2024 – present</dd></div>
+            <div><dt>Stack</dt><dd>Laravel, CodeIgniter, MySQL, REST APIs, Git</dd></div>
+            <div><dt>Product</dt><dd><a href="https://cubixbd.com/projects.html?product=hotel" target="_blank" rel="noopener">Cubix PMS <i class="bi bi-arrow-up-right" aria-hidden="true"></i><span class="visually-hidden"> (opens in new tab)</span></a></dd></div>
+          </dl>
+        </div>
       </div>
-    </div><!-- End Page Title -->
+    </section>
 
-    <section id="portfolio-details" class="portfolio-details section">
+    <section class="section section-alt">
+      <div class="wrap">
+        <div class="modules">
 
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="row gy-4">
-
-          <div class="col-lg-8">
-            <div class="portfolio-description pt-0">
-              <h2>Four core modules behind Cubix's hospitality products</h2>
-              <p>
-                At Cubix Technology I design and build the Restaurant (F&amp;B), Recipe, Inventory and Fixed Assets modules of Cubix PMS, the company's hotel management system. Cubix describes the PMS as having 16 purpose-built modules, 36+ connected OTA platforms and 100+ properties.
-              </p>
-              <p>
-                The same modules are reused in Cubix's standalone products: CuDine for restaurants, CuPOS for point of sale, StockMaster for inventory and CuFAM for fixed assets.
-              </p>
-              <h3 class="case-h3">What I did</h3>
-              <ul class="case-list">
-                <li>Owned each module across its full lifecycle: architecture, data modelling, development and cloud deployment.</li>
-                <li>Wrote the process flow diagrams, ER diagrams and SRS documents before development started.</li>
-                <li>Built the RESTful APIs that connect the modules to other platforms and the MySQL databases.</li>
-                <li>Managed version control, branching strategy and server deployments with Git.</li>
-                <li>Significantly reduced manual processing time for inventory and recipe workflows.</li>
-              </ul>
+          <article id="restaurant" class="module">
+            <img src="assets/img/portfolio/restaurant.svg" alt="" width="800" height="450">
+            <div>
+              <h2>Restaurant &amp; F&amp;B</h2>
+              <p>Restaurant and POS operations: food and beverage sales, tables, order processing, billing, and sales and revenue by outlet.</p>
+              <div class="products">
+                <span class="products-label">Runs in</span>
+                <a href="https://cubixbd.com/projects.html?product=hotel" target="_blank" rel="noopener">Cubix PMS<span class="visually-hidden"> (opens in new tab)</span></a>
+                <a href="https://cubixbd.com/projects.html?product=cudine" target="_blank" rel="noopener">CuDine<span class="visually-hidden"> (opens in new tab)</span></a>
+                <a href="https://cubixbd.com/projects.html?product=cupos" target="_blank" rel="noopener">CuPOS<span class="visually-hidden"> (opens in new tab)</span></a>
+              </div>
             </div>
-          </div>
+          </article>
 
-          <div class="col-lg-4">
-            <div class="portfolio-info" data-aos="fade-up" data-aos-delay="200">
-              <h3>Project information</h3>
-              <ul>
-                <li><strong>Company</strong>: Cubix Technology Ltd.</li>
-                <li><strong>Role</strong>: Senior Executive, Software Development</li>
-                <li><strong>Period</strong>: Jun 2024 – present</li>
-                <li><strong>Stack</strong>: Laravel, CodeIgniter, MySQL, REST APIs, Git</li>
-                <li><strong>Product</strong>: <a href="https://cubixbd.com/projects.html?product=hotel" target="_blank" rel="noopener">Cubix PMS ↗</a></li>
-              </ul>
+          <article id="recipe" class="module">
+            <img src="assets/img/portfolio/recipe.svg" alt="" width="800" height="450" loading="lazy">
+            <div>
+              <h2>Recipe management</h2>
+              <p>Kitchen recipes: ingredients and bill of materials, recipe costing, portion control, and the ingredients each food production needs.</p>
+              <div class="products">
+                <span class="products-label">Runs in</span>
+                <a href="https://cubixbd.com/projects.html?product=hotel" target="_blank" rel="noopener">Cubix PMS<span class="visually-hidden"> (opens in new tab)</span></a>
+                <a href="https://cubixbd.com/projects.html?product=cudine" target="_blank" rel="noopener">CuDine<span class="visually-hidden"> (opens in new tab)</span></a>
+              </div>
             </div>
-          </div>
+          </article>
+
+          <article id="inventory" class="module">
+            <img src="assets/img/portfolio/inventory.svg" alt="" width="800" height="450" loading="lazy">
+            <div>
+              <h2>Inventory</h2>
+              <p>Stock management: requisitions, sourcing, purchase orders, goods received notes (GRN) and quality checks, stock in and out, transfers, adjustments, wastage, suppliers and approvals.</p>
+              <div class="products">
+                <span class="products-label">Runs in</span>
+                <a href="https://cubixbd.com/projects.html?product=hotel" target="_blank" rel="noopener">Cubix PMS<span class="visually-hidden"> (opens in new tab)</span></a>
+                <a href="https://cubixbd.com/projects.html?product=cudine" target="_blank" rel="noopener">CuDine<span class="visually-hidden"> (opens in new tab)</span></a>
+                <a href="https://cubixbd.com/projects.html?product=cupos" target="_blank" rel="noopener">CuPOS<span class="visually-hidden"> (opens in new tab)</span></a>
+                <a href="https://cubixbd.com/projects.html?product=stockmaster" target="_blank" rel="noopener">StockMaster<span class="visually-hidden"> (opens in new tab)</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article id="fixed-assets" class="module">
+            <img src="assets/img/portfolio/fixed-assets.svg" alt="" width="800" height="450" loading="lazy">
+            <div>
+              <h2>Fixed assets</h2>
+              <p>Asset tracking for furniture, equipment, electronics and machinery, with location, department, depreciation and maintenance.</p>
+              <div class="products">
+                <span class="products-label">Runs in</span>
+                <a href="https://cubixbd.com/projects.html?product=hotel" target="_blank" rel="noopener">Cubix PMS<span class="visually-hidden"> (opens in new tab)</span></a>
+                <a href="https://cubixbd.com/projects.html?product=stockmaster" target="_blank" rel="noopener">StockMaster<span class="visually-hidden"> (opens in new tab)</span></a>
+                <a href="https://cubixbd.com/projects.html?product=cufam" target="_blank" rel="noopener">CuFAM<span class="visually-hidden"> (opens in new tab)</span></a>
+              </div>
+            </div>
+          </article>
 
         </div>
 
-        <!-- Module: Restaurant -->
-        <div id="restaurant" class="row gy-4 align-items-center case-module">
-          <div class="col-md-5"><img src="assets/img/portfolio/restaurant.svg" class="img-fluid case-cover" alt="Restaurant and F&amp;B module cover"></div>
-          <div class="col-md-7">
-            <h3>Restaurant &amp; F&amp;B</h3>
-            <p>Restaurant and POS operations: food and beverage sales, tables, order processing, billing, and sales and revenue by outlet.</p>
-            <div class="products">
-              <a href="https://cubixbd.com/projects.html?product=hotel" target="_blank" rel="noopener">Cubix PMS</a>
-              <a href="https://cubixbd.com/projects.html?product=cudine" target="_blank" rel="noopener">CuDine</a>
-              <a href="https://cubixbd.com/projects.html?product=cupos" target="_blank" rel="noopener">CuPOS</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Module: Recipe -->
-        <div id="recipe" class="row gy-4 align-items-center case-module">
-          <div class="col-md-5"><img src="assets/img/portfolio/recipe.svg" class="img-fluid case-cover" alt="Recipe management module cover"></div>
-          <div class="col-md-7">
-            <h3>Recipe Management</h3>
-            <p>Kitchen recipes: ingredients and bill of materials, recipe costing, portion control, and the ingredients each food production needs.</p>
-            <div class="products">
-              <a href="https://cubixbd.com/projects.html?product=hotel" target="_blank" rel="noopener">Cubix PMS</a>
-              <a href="https://cubixbd.com/projects.html?product=cudine" target="_blank" rel="noopener">CuDine</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Module: Inventory -->
-        <div id="inventory" class="row gy-4 align-items-center case-module">
-          <div class="col-md-5"><img src="assets/img/portfolio/inventory.svg" class="img-fluid case-cover" alt="Inventory module cover"></div>
-          <div class="col-md-7">
-            <h3>Inventory</h3>
-            <p>Stock management: requisitions, sourcing, purchase orders, GRN and QC, stock in and out, transfers, adjustments, wastage, suppliers and approvals.</p>
-            <div class="products">
-              <a href="https://cubixbd.com/projects.html?product=hotel" target="_blank" rel="noopener">Cubix PMS</a>
-              <a href="https://cubixbd.com/projects.html?product=cudine" target="_blank" rel="noopener">CuDine</a>
-              <a href="https://cubixbd.com/projects.html?product=cupos" target="_blank" rel="noopener">CuPOS</a>
-              <a href="https://cubixbd.com/projects.html?product=stockmaster" target="_blank" rel="noopener">StockMaster</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Module: Fixed Assets -->
-        <div id="fixed-assets" class="row gy-4 align-items-center case-module">
-          <div class="col-md-5"><img src="assets/img/portfolio/fixed-assets.svg" class="img-fluid case-cover" alt="Fixed assets module cover"></div>
-          <div class="col-md-7">
-            <h3>Fixed Assets</h3>
-            <p>Asset tracking for furniture, equipment, electronics and machinery, with location, department, depreciation and maintenance.</p>
-            <div class="products">
-              <a href="https://cubixbd.com/projects.html?product=hotel" target="_blank" rel="noopener">Cubix PMS</a>
-              <a href="https://cubixbd.com/projects.html?product=stockmaster" target="_blank" rel="noopener">StockMaster</a>
-              <a href="https://cubixbd.com/projects.html?product=cufam" target="_blank" rel="noopener">CuFAM</a>
-            </div>
-          </div>
-        </div>
-
-        <p class="case-source">Module descriptions follow Cubix Technology's own product pages at <a href="https://cubixbd.com/projects.html" target="_blank" rel="noopener">cubixbd.com</a>.</p>
-
-        <div class="text-center">
-          <a href="index.html#portfolio" class="btn-cv"><i class="bi bi-arrow-left"></i> All projects</a>
-        </div>
-
+        <p class="case-source">Module descriptions follow Cubix Technology's own product pages at <a href="https://cubixbd.com/projects.html" target="_blank" rel="noopener">cubixbd.com<span class="visually-hidden"> (opens in new tab)</span></a>.</p>
       </div>
+    </section>
 
+    <section class="section">
+      <div class="wrap contact-grid">
+        <div class="contact-copy">
+          <h2>Want the details?</h2>
+          <p>I'm open to remote backend and API roles worldwide, and to ERP, API or Oracle projects.</p>
+          <div class="btns">
+            <a href="https://www.linkedin.com/in/zahiruddin-aqib-90561b136/" class="btn btn-solid btn-lg" target="_blank" rel="noopener"><i class="bi bi-linkedin" aria-hidden="true"></i> LinkedIn<span class="visually-hidden"> (opens in new tab)</span></a>
+            <a href="https://github.com/Aqib212" class="btn btn-line btn-lg" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i> GitHub<span class="visually-hidden"> (opens in new tab)</span></a>
+          </div>
+        </div>
+      </div>
     </section>
 
   </main>
 
-  <footer id="footer" class="footer position-relative light-background">
-    <div class="container text-center">
-      <div class="footer-links">
-        <a href="https://www.linkedin.com/in/zahiruddin-aqib-90561b136/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
-        <a href="https://github.com/Aqib212" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
-        <a href="https://independent.academia.edu/ZahiruddinAqib" target="_blank" rel="noopener" aria-label="Academia.edu"><i class="bi bi-mortarboard"></i></a>
-        <a href="mailto:aqibzahiruddin@gmail.com" aria-label="Email"><i class="bi bi-envelope"></i></a>
-      </div>
-      <div class="copyright">
-        <p>© 2026 <strong>Md. Zahiruddin Aqib</strong>. Built with Bootstrap.</p>
-      </div>
+  <!-- Footer: copied from index.html; keep the two in step. -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 Md. Zahiruddin Aqib · Open to remote roles worldwide</p>
+      <nav class="footer-links" aria-label="Profiles">
+        <a href="https://www.linkedin.com/in/zahiruddin-aqib-90561b136/" target="_blank" rel="noopener">LinkedIn<span class="visually-hidden"> (opens in new tab)</span></a>
+        <a href="https://github.com/Aqib212" target="_blank" rel="noopener">GitHub<span class="visually-hidden"> (opens in new tab)</span></a>
+        <a href="https://independent.academia.edu/ZahiruddinAqib" target="_blank" rel="noopener">Academia<span class="visually-hidden"> (opens in new tab)</span></a>
+        <a href="mailto:aqibzahiruddin@gmail.com">Email</a>
+      </nav>
     </div>
   </footer>
 
-  <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="Back to top"><i class="bi bi-arrow-up-short"></i></a>
-
-  <!-- Preloader -->
-  <div id="preloader"></div>
-
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-
-  <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
 
 </body>

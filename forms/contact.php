@@ -1,6 +1,6 @@
 <?php
-// Contact form handler. assets/vendor/php-email-form/validate.js posts here
-// and shows "sent" only when the response body is exactly "OK".
+// Contact form handler. assets/js/main.js posts here and shows "sent" only
+// when the body is exactly "OK"; any other short sentence is shown as the error.
 // Sending needs a working mail setup on the server (php.ini sendmail/SMTP;
 // in Laragon: Menu > Preferences > Mail Sender).
 
