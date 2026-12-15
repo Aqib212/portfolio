@@ -4,18 +4,18 @@
   "title": "Design System: Md. Zahiruddin Aqib · Portfolio",
   "extensions": {
     "colorMeta": {
-      "accent": { "role": "primary", "displayName": "Ledger Green", "canonical": "#146c52", "tonalRamp": ["#06241b", "#0b3b2d", "#0e5440", "#146c52", "#2f8a6c", "#6bb399", "#b5dccc", "#e3f1eb"] },
-      "accent-hover": { "role": "primary", "displayName": "Deep Ledger Green", "canonical": "#0e5440", "tonalRamp": ["#06241b", "#0b3b2d", "#0e5440", "#146c52", "#2f8a6c", "#6bb399", "#b5dccc", "#e3f1eb"] },
-      "accent-tint": { "role": "primary", "displayName": "Mint Wash", "canonical": "#e3f1eb", "tonalRamp": ["#06241b", "#0b3b2d", "#0e5440", "#146c52", "#2f8a6c", "#6bb399", "#cfe7dc", "#e3f1eb"] },
-      "ground": { "role": "neutral", "displayName": "Paper Ground", "canonical": "#fbfcfb", "tonalRamp": ["#0f1613", "#26302c", "#3d4743", "#59635e", "#8a948f", "#cdd5d0", "#e2e7e4", "#fbfcfb"] },
-      "surface": { "role": "neutral", "displayName": "Sage Surface", "canonical": "#f3f6f4", "tonalRamp": ["#0f1613", "#26302c", "#3d4743", "#59635e", "#8a948f", "#cdd5d0", "#e2e7e4", "#f3f6f4"] },
-      "card": { "role": "neutral", "displayName": "Card White", "canonical": "#ffffff", "tonalRamp": ["#0f1613", "#26302c", "#3d4743", "#59635e", "#8a948f", "#cdd5d0", "#f3f6f4", "#ffffff"] },
-      "ink": { "role": "neutral", "displayName": "Ink", "canonical": "#0f1613", "tonalRamp": ["#0f1613", "#26302c", "#3d4743", "#59635e", "#8a948f", "#cdd5d0", "#e2e7e4", "#fbfcfb"] },
-      "ink-hover": { "role": "neutral", "displayName": "Ink Lift", "canonical": "#26302c", "tonalRamp": ["#0f1613", "#26302c", "#3d4743", "#59635e", "#8a948f", "#cdd5d0", "#e2e7e4", "#fbfcfb"] },
-      "text": { "role": "neutral", "displayName": "Body Slate", "canonical": "#2a332f", "tonalRamp": ["#0f1613", "#2a332f", "#3d4743", "#59635e", "#8a948f", "#cdd5d0", "#e2e7e4", "#fbfcfb"] },
-      "muted": { "role": "neutral", "displayName": "Muted Slate", "canonical": "#59635e", "tonalRamp": ["#0f1613", "#26302c", "#3d4743", "#59635e", "#8a948f", "#cdd5d0", "#e2e7e4", "#fbfcfb"] },
-      "line": { "role": "neutral", "displayName": "Hairline", "canonical": "#e2e7e4", "tonalRamp": ["#0f1613", "#26302c", "#3d4743", "#59635e", "#8a948f", "#cdd5d0", "#e2e7e4", "#fbfcfb"] },
-      "line-strong": { "role": "neutral", "displayName": "Strong Hairline", "canonical": "#cdd5d0", "tonalRamp": ["#0f1613", "#26302c", "#3d4743", "#59635e", "#8a948f", "#cdd5d0", "#e2e7e4", "#fbfcfb"] }
+      "accent": { "role": "primary", "displayName": "Ledger Green", "canonical": "#146c52", "tonalRamp": ["#06241b", "#0b3b2d", "#0e5440", "#146c52", "#2f8a6c", "#6bb399", "#b5dccc", "#e3efe7"] },
+      "accent-hover": { "role": "primary", "displayName": "Deep Ledger Green", "canonical": "#0e5440", "tonalRamp": ["#06241b", "#0b3b2d", "#0e5440", "#146c52", "#2f8a6c", "#6bb399", "#b5dccc", "#e3efe7"] },
+      "accent-tint": { "role": "primary", "displayName": "Mint Wash", "canonical": "#e3efe7", "tonalRamp": ["#06241b", "#0b3b2d", "#0e5440", "#146c52", "#2f8a6c", "#6bb399", "#cfe3d6", "#e3efe7"] },
+      "ground": { "role": "neutral", "displayName": "Paper Ground", "canonical": "#faf7f2", "tonalRamp": ["#1c1915", "#332d27", "#3d4743", "#6b6258", "#8a948f", "#d4ccbf", "#e7e1d7", "#faf7f2"] },
+      "surface": { "role": "neutral", "displayName": "Linen Surface", "canonical": "#f2ede5", "tonalRamp": ["#1c1915", "#332d27", "#3d4743", "#6b6258", "#8a948f", "#d4ccbf", "#e7e1d7", "#f2ede5"] },
+      "card": { "role": "neutral", "displayName": "Card White", "canonical": "#ffffff", "tonalRamp": ["#1c1915", "#332d27", "#3d4743", "#6b6258", "#8a948f", "#d4ccbf", "#f2ede5", "#ffffff"] },
+      "ink": { "role": "neutral", "displayName": "Ink", "canonical": "#1c1915", "tonalRamp": ["#1c1915", "#332d27", "#3d4743", "#6b6258", "#8a948f", "#d4ccbf", "#e7e1d7", "#faf7f2"] },
+      "ink-hover": { "role": "neutral", "displayName": "Ink Lift", "canonical": "#332d27", "tonalRamp": ["#1c1915", "#332d27", "#3d4743", "#6b6258", "#8a948f", "#d4ccbf", "#e7e1d7", "#faf7f2"] },
+      "text": { "role": "neutral", "displayName": "Body Slate", "canonical": "#39322b", "tonalRamp": ["#1c1915", "#39322b", "#3d4743", "#6b6258", "#8a948f", "#d4ccbf", "#e7e1d7", "#faf7f2"] },
+      "muted": { "role": "neutral", "displayName": "Muted Slate", "canonical": "#6b6258", "tonalRamp": ["#1c1915", "#332d27", "#3d4743", "#6b6258", "#8a948f", "#d4ccbf", "#e7e1d7", "#faf7f2"] },
+      "line": { "role": "neutral", "displayName": "Hairline", "canonical": "#e7e1d7", "tonalRamp": ["#1c1915", "#332d27", "#3d4743", "#6b6258", "#8a948f", "#d4ccbf", "#e7e1d7", "#faf7f2"] },
+      "line-strong": { "role": "neutral", "displayName": "Strong Hairline", "canonical": "#d4ccbf", "tonalRamp": ["#1c1915", "#332d27", "#3d4743", "#6b6258", "#8a948f", "#d4ccbf", "#e7e1d7", "#faf7f2"] }
     },
     "typographyMeta": {
       "display": { "displayName": "Display", "purpose": "The name on the home hero and the case-study title. One per page." },
@@ -26,10 +26,10 @@
       "label": { "displayName": "Label", "purpose": "Dates, project meta, employer line, stack and fact terms. Sentence case, tabular numerals." }
     },
     "shadows": [
-      { "name": "hover-lift", "value": "0 12px 32px -12px rgb(15 22 19 / 0.18), 0 2px 6px -2px rgb(15 22 19 / 0.08)", "purpose": "Project cards on hover, with a 2px lift." },
-      { "name": "portrait-ring", "value": "0 0 0 1px #e2e7e4, 0 4px 12px -4px rgb(15 22 19 / 0.25)", "purpose": "The round hero portrait." },
-      { "name": "menu-drop", "value": "0 16px 24px -16px rgb(15 22 19 / 0.2)", "purpose": "Open mobile nav panel." },
-      { "name": "focus-halo", "value": "0 0 0 3px #e3f1eb", "purpose": "Form field focus." }
+      { "name": "hover-lift", "value": "0 12px 32px -12px rgb(28 25 21 / 0.18), 0 2px 6px -2px rgb(28 25 21 / 0.08)", "purpose": "Project cards on hover, with a 2px lift." },
+      { "name": "portrait", "value": "0 12px 32px -12px rgb(28 25 21 / 0.18), 0 2px 6px -2px rgb(28 25 21 / 0.08)", "purpose": "The large 4:5 hero portrait (same as the hover shadow)." },
+      { "name": "menu-drop", "value": "0 16px 24px -16px rgb(28 25 21 / 0.2)", "purpose": "Open mobile nav panel." },
+      { "name": "focus-halo", "value": "0 0 0 3px #e3efe7", "purpose": "Form field focus." }
     ],
     "motion": [
       { "name": "ease-out", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "All state transitions and the hero entrance." },
@@ -51,7 +51,7 @@
       "refersTo": "button-solid",
       "description": "Primary action: the LinkedIn profile button and form submit.",
       "html": "<a href=\"#\" class=\"ds-btn ds-btn-solid\">LinkedIn</a>",
-      "css": ".ds-btn { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 44px; padding: 0.6rem 1.15rem; border-radius: 999px; font-family: Inter, system-ui, sans-serif; font-size: 0.9375rem; font-weight: 600; line-height: 1.2; text-decoration: none; border: 1px solid transparent; transition: background-color 0.2s cubic-bezier(0.16,1,0.3,1), border-color 0.2s cubic-bezier(0.16,1,0.3,1), transform 0.2s cubic-bezier(0.16,1,0.3,1); } .ds-btn-solid { background: #0f1613; color: #fff; } .ds-btn-solid:hover { background: #26302c; } .ds-btn:active { transform: translateY(1px); } .ds-btn:focus-visible { outline: 2px solid #146c52; outline-offset: 3px; }"
+      "css": ".ds-btn { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 44px; padding: 0.6rem 1.15rem; border-radius: 999px; font-family: Inter, system-ui, sans-serif; font-size: 0.9375rem; font-weight: 600; line-height: 1.2; text-decoration: none; border: 1px solid transparent; transition: background-color 0.2s cubic-bezier(0.16,1,0.3,1), border-color 0.2s cubic-bezier(0.16,1,0.3,1), transform 0.2s cubic-bezier(0.16,1,0.3,1); } .ds-btn-solid { background: #1c1915; color: #fff; } .ds-btn-solid:hover { background: #332d27; } .ds-btn:active { transform: translateY(1px); } .ds-btn:focus-visible { outline: 2px solid #146c52; outline-offset: 3px; }"
     },
     {
       "name": "Line Button",
@@ -59,7 +59,7 @@
       "refersTo": "button-line",
       "description": "Secondary action: GitHub, CV download, header profile links.",
       "html": "<a href=\"#\" class=\"ds-btn-line\">GitHub</a>",
-      "css": ".ds-btn-line { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 44px; padding: 0.6rem 1.15rem; border-radius: 999px; font-family: Inter, system-ui, sans-serif; font-size: 0.9375rem; font-weight: 600; line-height: 1.2; text-decoration: none; background: #fff; color: #0f1613; border: 1px solid #cdd5d0; transition: border-color 0.2s cubic-bezier(0.16,1,0.3,1), transform 0.2s cubic-bezier(0.16,1,0.3,1); } .ds-btn-line:hover { border-color: #0f1613; } .ds-btn-line:active { transform: translateY(1px); } .ds-btn-line:focus-visible { outline: 2px solid #146c52; outline-offset: 3px; }"
+      "css": ".ds-btn-line { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 44px; padding: 0.6rem 1.15rem; border-radius: 999px; font-family: Inter, system-ui, sans-serif; font-size: 0.9375rem; font-weight: 600; line-height: 1.2; text-decoration: none; background: #fff; color: #1c1915; border: 1px solid #d4ccbf; transition: border-color 0.2s cubic-bezier(0.16,1,0.3,1), transform 0.2s cubic-bezier(0.16,1,0.3,1); } .ds-btn-line:hover { border-color: #1c1915; } .ds-btn-line:active { transform: translateY(1px); } .ds-btn-line:focus-visible { outline: 2px solid #146c52; outline-offset: 3px; }"
     },
     {
       "name": "Text Link",
@@ -75,7 +75,7 @@
       "refersTo": "nav-link",
       "description": "Sticky top bar: name left, pill section links and profile buttons right.",
       "html": "<header class=\"ds-header\"><a class=\"ds-brand\" href=\"#\">Md. Zahiruddin Aqib</a><nav><a class=\"ds-nav-link\" href=\"#\">Work</a><a class=\"ds-nav-link ds-active\" href=\"#\">About</a><a class=\"ds-nav-link\" href=\"#\">Experience</a><a class=\"ds-nav-link\" href=\"#\">Contact</a></nav></header>",
-      "css": ".ds-header { display: flex; align-items: center; gap: 1.5rem; height: 64px; padding: 0 1.5rem; background: rgb(251 252 251 / 0.94); border-bottom: 1px solid #e2e7e4; font-family: Inter, system-ui, sans-serif; } .ds-brand { color: #0f1613; font-weight: 650; font-size: 1rem; letter-spacing: -0.01em; text-decoration: none; } .ds-header nav { display: flex; gap: 0.25rem; margin-left: auto; } .ds-nav-link { padding: 0.45rem 0.75rem; border-radius: 999px; color: #59635e; font-size: 0.9375rem; font-weight: 500; text-decoration: none; transition: color 0.2s, background-color 0.2s; } .ds-nav-link:hover { color: #0f1613; } .ds-nav-link.ds-active { color: #0f1613; background: #f3f6f4; } .ds-nav-link:focus-visible { outline: 2px solid #146c52; outline-offset: 3px; }"
+      "css": ".ds-header { display: flex; align-items: center; gap: 1.5rem; height: 64px; padding: 0 1.5rem; background: rgb(250 247 242 / 0.94); border-bottom: 1px solid #e7e1d7; font-family: Inter, system-ui, sans-serif; } .ds-brand { color: #1c1915; font-weight: 650; font-size: 1rem; letter-spacing: -0.01em; text-decoration: none; } .ds-header nav { display: flex; gap: 0.25rem; margin-left: auto; } .ds-nav-link { padding: 0.45rem 0.75rem; border-radius: 999px; color: #6b6258; font-size: 0.9375rem; font-weight: 500; text-decoration: none; transition: color 0.2s, background-color 0.2s; } .ds-nav-link:hover { color: #1c1915; } .ds-nav-link.ds-active { color: #1c1915; background: #f2ede5; } .ds-nav-link:focus-visible { outline: 2px solid #146c52; outline-offset: 3px; }"
     },
     {
       "name": "Product Pill",
@@ -83,7 +83,7 @@
       "refersTo": "product-pill",
       "description": "Link to a live product page running the module.",
       "html": "<div class=\"ds-products\"><a href=\"#\">Cubix PMS</a><a href=\"#\">CuDine</a><a href=\"#\">CuPOS</a></div>",
-      "css": ".ds-products { display: flex; flex-wrap: wrap; gap: 0.4rem; font-family: Inter, system-ui, sans-serif; } .ds-products a { padding: 0.25rem 0.65rem; border-radius: 999px; background: #e3f1eb; color: #0e5440; font-size: 0.8125rem; font-weight: 600; text-decoration: none; transition: background-color 0.2s; } .ds-products a:hover { background: #cfe7dc; } .ds-products a:focus-visible { outline: 2px solid #146c52; outline-offset: 3px; }"
+      "css": ".ds-products { display: flex; flex-wrap: wrap; gap: 0.4rem; font-family: Inter, system-ui, sans-serif; } .ds-products a { padding: 0.25rem 0.65rem; border-radius: 999px; background: #e3efe7; color: #0e5440; font-size: 0.8125rem; font-weight: 600; text-decoration: none; transition: background-color 0.2s; } .ds-products a:hover { background: #cfe3d6; } .ds-products a:focus-visible { outline: 2px solid #146c52; outline-offset: 3px; }"
     },
     {
       "name": "Stack Tag",
@@ -91,15 +91,15 @@
       "refersTo": "tag",
       "description": "Passive technology tag on project cards.",
       "html": "<div class=\"ds-tags\"><span>Oracle</span><span>PL/SQL</span><span>REST</span></div>",
-      "css": ".ds-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; font-family: Inter, system-ui, sans-serif; } .ds-tags span { padding: 0.2rem 0.55rem; border: 1px solid #e2e7e4; border-radius: 6px; color: #59635e; font-size: 0.8125rem; font-weight: 500; }"
+      "css": ".ds-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; font-family: Inter, system-ui, sans-serif; } .ds-tags span { padding: 0.2rem 0.55rem; border: 1px solid #e7e1d7; border-radius: 6px; color: #6b6258; font-size: 0.8125rem; font-weight: 500; }"
     },
     {
       "name": "Project Card",
       "kind": "card",
       "refersTo": "project-card",
-      "description": "Work card: 16:9 cover, meta, title, description, pills, link. Lifts on hover.",
+      "description": "Work card: 16:9 cover, never cropped (product-shot window fully in frame on the cover gradient, abstract UI, no text or numbers; zooms 3.5% on hover), meta, title, description, pills, link. Lifts on hover.",
       "html": "<article class=\"ds-card\"><div class=\"ds-cover\"></div><div class=\"ds-card-body\"><h3>Inventory module</h3><p>Requisitions, purchase orders, goods received notes and stock movement.</p><a href=\"#\">Case study →</a></div></article>",
-      "css": ".ds-card { display: flex; flex-direction: column; max-width: 420px; background: #fff; border: 1px solid #e2e7e4; border-radius: 12px; overflow: hidden; font-family: Inter, system-ui, sans-serif; transition: border-color 0.25s cubic-bezier(0.16,1,0.3,1), box-shadow 0.25s cubic-bezier(0.16,1,0.3,1), transform 0.25s cubic-bezier(0.16,1,0.3,1); } .ds-card:hover { border-color: #cdd5d0; box-shadow: 0 12px 32px -12px rgb(15 22 19 / 0.18), 0 2px 6px -2px rgb(15 22 19 / 0.08); transform: translateY(-2px); } .ds-cover { aspect-ratio: 16 / 9; background: linear-gradient(135deg, #553600, #9a6a17); border-bottom: 1px solid #e2e7e4; } .ds-card-body { display: flex; flex-direction: column; gap: 0.75rem; padding: 1.5rem; } .ds-card h3 { margin: 0; color: #0f1613; font-size: 1.3125rem; font-weight: 650; letter-spacing: -0.02em; line-height: 1.2; } .ds-card p { margin: 0; color: #2a332f; font-size: 0.9375rem; line-height: 1.6; } .ds-card a { color: #146c52; font-weight: 600; font-size: 0.9375rem; text-decoration: none; } .ds-card a:hover { text-decoration: underline; }"
+      "css": ".ds-card { display: flex; flex-direction: column; max-width: 420px; background: #fff; border: 1px solid #e7e1d7; border-radius: 12px; overflow: hidden; font-family: Inter, system-ui, sans-serif; transition: border-color 0.25s cubic-bezier(0.16,1,0.3,1), box-shadow 0.25s cubic-bezier(0.16,1,0.3,1), transform 0.25s cubic-bezier(0.16,1,0.3,1); } .ds-card:hover { border-color: #d4ccbf; box-shadow: 0 12px 32px -12px rgb(28 25 21 / 0.18), 0 2px 6px -2px rgb(28 25 21 / 0.08); transform: translateY(-2px); } .ds-cover { aspect-ratio: 16 / 9; background: linear-gradient(135deg, #553600, #9a6a17); } .ds-card-body { display: flex; flex-direction: column; gap: 0.75rem; padding: 1.5rem; } .ds-card h3 { margin: 0; color: #1c1915; font-size: 1.3125rem; font-weight: 650; letter-spacing: -0.02em; line-height: 1.2; } .ds-card p { margin: 0; color: #39322b; font-size: 0.9375rem; line-height: 1.6; } .ds-card a { color: #146c52; font-weight: 600; font-size: 0.9375rem; text-decoration: none; } .ds-card a:hover { text-decoration: underline; }"
     },
     {
       "name": "Text Input",
@@ -107,7 +107,7 @@
       "refersTo": "input",
       "description": "Contact form field with label above.",
       "html": "<label class=\"ds-field\"><span>Your email</span><input type=\"email\" placeholder=\"you@company.com\"></label>",
-      "css": ".ds-field { display: block; font-family: Inter, system-ui, sans-serif; } .ds-field span { display: block; margin-bottom: 0.4rem; color: #0f1613; font-size: 0.875rem; font-weight: 600; } .ds-field input { width: 100%; padding: 0.7rem 0.85rem; border: 1px solid #cdd5d0; border-radius: 8px; background: #fbfcfb; color: #0f1613; font: inherit; font-size: 1rem; transition: border-color 0.2s, box-shadow 0.2s; } .ds-field input:focus { outline: none; border-color: #146c52; box-shadow: 0 0 0 3px #e3f1eb; }"
+      "css": ".ds-field { display: block; font-family: Inter, system-ui, sans-serif; } .ds-field span { display: block; margin-bottom: 0.4rem; color: #1c1915; font-size: 0.875rem; font-weight: 600; } .ds-field input { width: 100%; padding: 0.7rem 0.85rem; border: 1px solid #d4ccbf; border-radius: 8px; background: #faf7f2; color: #1c1915; font: inherit; font-size: 1rem; transition: border-color 0.2s, box-shadow 0.2s; } .ds-field input:focus { outline: none; border-color: #146c52; box-shadow: 0 0 0 3px #e3efe7; }"
     },
     {
       "name": "Timeline Row",
@@ -115,14 +115,14 @@
       "refersTo": "timeline",
       "description": "Signature: muted tabular date column beside role, employer and bullets.",
       "html": "<div class=\"ds-row\"><div class=\"ds-when\">Jun 2024 – present</div><div><h3>Senior Executive, Software Development</h3><p class=\"ds-where\">Cubix Technology Ltd., Dhaka</p><ul><li>Built the Restaurant, Recipe, Inventory and Fixed Assets modules.</li></ul></div></div>",
-      "css": ".ds-row { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); gap: 1.5rem; padding-block: 1.5rem; border-top: 1px solid #e2e7e4; font-family: Inter, system-ui, sans-serif; color: #2a332f; } .ds-when { color: #59635e; font-size: 0.875rem; font-variant-numeric: tabular-nums; padding-top: 0.2rem; } .ds-row h3 { margin: 0; color: #0f1613; font-size: 1.1875rem; font-weight: 650; letter-spacing: -0.02em; } .ds-where { margin: 0.15rem 0 0; color: #59635e; font-size: 0.9375rem; } .ds-row ul { margin: 0.75rem 0 0; padding-left: 1.1rem; } .ds-row li::marker { color: #cdd5d0; }"
+      "css": ".ds-row { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); gap: 1.5rem; padding-block: 1.5rem; border-top: 1px solid #e7e1d7; font-family: Inter, system-ui, sans-serif; color: #39322b; } .ds-when { color: #6b6258; font-size: 0.875rem; font-variant-numeric: tabular-nums; padding-top: 0.2rem; } .ds-row h3 { margin: 0; color: #1c1915; font-size: 1.1875rem; font-weight: 650; letter-spacing: -0.02em; } .ds-where { margin: 0.15rem 0 0; color: #6b6258; font-size: 0.9375rem; } .ds-row ul { margin: 0.75rem 0 0; padding-left: 1.1rem; } .ds-row li::marker { color: #d4ccbf; }"
     }
   ],
   "narrative": {
     "northStar": "The Shipped Changelog",
-    "overview": "A conventional developer portfolio finished to product-software polish: a near-white page, near-black type, hairline rules and one deep green for anything you can follow. It reads like a well-kept product site rather than a template. The page is quiet so the work can be loud; the only saturated colour anywhere lives inside the hand-drawn project covers.\n\nDensity is moderate and editorial: generous section padding, a 1120px content column, and two-column grids that collapse to one. Hierarchy comes from Inter's weight and tracking, not from colour, ornament or size jumps. Depth is almost absent; cards lift with a soft shadow only when hovered.\n\nThe form is deliberate. The owner chose the familiar portfolio shape over unconventional directions, so the system competes on finish (spacing, type, states), not on novelty. Rejected outright: the iPortfolio template idiom of a left sidebar, typing hero, icon stat counters, filter rows and underlined section headings.",
+    "overview": "A conventional developer portfolio finished to product-software polish: a warm paper page, warm near-black type, hairline rules and one deep green for anything you can follow. It reads like a well-kept product site rather than a template. The page is quiet so the work can be loud; the only saturated colour anywhere lives inside the hand-drawn project covers.\n\nDensity is moderate and editorial: generous section padding, a 1120px content column, and two-column grids that collapse to one. Hierarchy comes from Inter's weight and tracking, not from colour, ornament or size jumps. Depth is almost absent; cards lift with a soft shadow only when hovered.\n\nThe form is deliberate. The owner chose the familiar portfolio shape over unconventional directions, so the system competes on finish (spacing, type, states), not on novelty. Rejected outright: the iPortfolio template idiom of a left sidebar, typing hero, icon stat counters, filter rows and underlined section headings.",
     "keyCharacteristics": [
-      "Green-grey near-white ground, near-black ink, one deep green accent.",
+      "Warm paper ground, near-black ink, one deep green accent.",
       "Inter only, tight negative tracking on headings, tabular numerals for dates.",
       "Hairline borders and 12px corners; pills for controls.",
       "Flat at rest; a soft offset shadow and 2px lift on card hover only.",
@@ -136,11 +136,11 @@
       { "name": "The Lift On Hover Rule", "body": "Surfaces are flat at rest. A card earns its shadow only while hovered; nothing ships with a resting drop shadow.", "section": "elevation" }
     ],
     "dos": [
-      "Do keep primary actions in Ink (`#0f1613`) pills and secondary actions in white line pills; the green accent is for links, focus and product pills.",
+      "Do keep primary actions in Ink (`#1c1915`) pills and secondary actions in white line pills; the green accent is for links, focus and product pills.",
       "Do use the 12px corner for containers and full pills for anything pressable.",
       "Do set every date and year range in the muted label style with tabular numerals.",
-      "Do separate sections with a 1px Hairline and alternate Paper Ground and Sage Surface bands.",
-      "Do let covers carry colour: one cover-palette gradient per project, white simplified UI shapes, no text.",
+      "Do separate sections with a 1px Hairline and alternate Paper Ground and Linen Surface bands.",
+      "Do let covers carry colour: one cover-palette gradient per project carrying a large product-shot window of that module's UI, fully in frame, abstract shapes only, no text or numbers.",
       "Do keep hover motion small: 2px lift on cards, 3px arrow nudge, 1px press, 0.2 to 0.25s on `cubic-bezier(0.16, 1, 0.3, 1)`, all disabled under reduced motion."
     ],
     "donts": [

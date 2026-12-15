@@ -2,18 +2,18 @@
 name: Md. Zahiruddin Aqib · Portfolio
 description: A product-grade developer portfolio for a backend and API engineer; the shipped work leads.
 colors:
-  ground: "#fbfcfb"
-  surface: "#f3f6f4"
+  ground: "#faf7f2"
+  surface: "#f2ede5"
   card: "#ffffff"
-  ink: "#0f1613"
-  ink-hover: "#26302c"
-  text: "#2a332f"
-  muted: "#59635e"
-  line: "#e2e7e4"
-  line-strong: "#cdd5d0"
+  ink: "#1c1915"
+  ink-hover: "#332d27"
+  text: "#39322b"
+  muted: "#6b6258"
+  line: "#e7e1d7"
+  line-strong: "#d4ccbf"
   accent: "#146c52"
   accent-hover: "#0e5440"
-  accent-tint: "#e3f1eb"
+  accent-tint: "#e3efe7"
 typography:
   display:
     fontFamily: "Inter, system-ui, -apple-system, Segoe UI, sans-serif"
@@ -114,14 +114,14 @@ components:
 
 **Creative North Star: "The Shipped Changelog"**
 
-A conventional developer portfolio finished to product-software polish: a near-white page, near-black type, hairline rules and one deep green for anything you can follow. It reads like a well-kept product site rather than a template. The page is quiet so the work can be loud; the only saturated colour anywhere lives inside the hand-drawn project covers.
+A conventional developer portfolio finished to product-software polish: a warm paper page, warm near-black type, hairline rules and one deep green for anything you can follow. It reads like a well-kept product site rather than a template. The page is quiet so the work can be loud; the only saturated colour anywhere lives inside the hand-drawn project covers.
 
 Density is moderate and editorial: generous section padding, a 1120px content column, and two-column grids that collapse to one. Hierarchy comes from Inter's weight and tracking, not from colour, ornament or size jumps. Depth is almost absent; cards lift with a soft shadow only when hovered.
 
 The form is deliberate. The owner chose the familiar portfolio shape over unconventional directions, so the system competes on finish (spacing, type, states), not on novelty. Rejected outright: the iPortfolio template idiom of a left sidebar, typing hero, icon stat counters, filter rows and underlined section headings.
 
 **Key Characteristics:**
-- Green-grey near-white ground, near-black ink, one deep green accent.
+- Warm paper ground, near-black ink, one deep green accent.
 - Inter only, tight negative tracking on headings, tabular numerals for dates.
 - Hairline borders and 12px corners; pills for controls.
 - Flat at rest; a soft offset shadow and 2px lift on card hover only.
@@ -129,7 +129,7 @@ The form is deliberate. The owner chose the familiar portfolio shape over unconv
 
 ## Colors
 
-A cool, faintly green-tinted neutral system with a single forest-green accent; everything else is ink and grey.
+A warm paper neutral system (hue ~75, tuned to the earthy project covers) with a single forest-green accent; everything else is warm ink and taupe grey.
 
 ### Primary
 - **Ledger Green** (`accent`): text links, card-title hover, focus outlines, form focus border, caret and the product-pill text. It marks "this goes somewhere". It is not used for buttons or large fills.
@@ -138,7 +138,7 @@ A cool, faintly green-tinted neutral system with a single forest-green accent; e
 
 ### Neutral
 - **Paper Ground** (`ground`): page background, header (at 94% opacity), input fills.
-- **Sage Surface** (`surface`): alternating section bands and the active nav-link pill.
+- **Linen Surface** (`surface`): alternating section bands and the active nav-link pill.
 - **Card White** (`card`): project cards, facts panel, contact form, line-button fill.
 - **Ink** (`ink`): headings, the solid primary button, the brand name.
 - **Ink Lift** (`ink-hover`): hover fill of the solid button.
@@ -177,7 +177,7 @@ A cool, faintly green-tinted neutral system with a single forest-green accent; e
 
 ## Layout
 
-A single centred column capped at 1120px with fluid side padding (1.25 to 2rem). Sections are stacked bands with fluid vertical padding (4.5 to 7.5rem), separated by a hairline, alternating Paper Ground and Sage Surface. A sticky 64px header sits on top; anchor scrolling is offset to clear it.
+A single centred column capped at 1120px with fluid side padding (1.25 to 2rem). Sections are stacked bands with fluid vertical padding (4.5 to 7.5rem), separated by a hairline, alternating Paper Ground and Linen Surface. A sticky 64px header sits on top; anchor scrolling is offset to clear it.
 
 Content grids are asymmetric two-column splits by fractions (5:7 for about and contact, 8:4 for experience, 7:4 for the case-study intro, 5:6 for case-study modules). The work grid is two equal columns with one full-width "wide" card that lays its cover beside its text at 7:6. Timelines and publications use a fixed 9.5rem left metadata column beside the content.
 
@@ -187,20 +187,20 @@ Breakpoints follow Bootstrap's: below 992px the header nav collapses into a togg
 
 ## Elevation & Depth
 
-Flat by default. Depth is conveyed by tonal bands (ground against surface) and white cards on hairline borders. Shadow appears as a state response on cards, plus two small structural cases: a ring-and-drop under the round portrait and a short drop under the open mobile menu panel.
+Flat by default. Depth is conveyed by tonal bands (ground against surface) and white cards on hairline borders. Shadow appears as a state response on cards, plus two small structural cases: the hover shadow reused under the hero portrait and a short drop under the open mobile menu panel.
 
 ### Shadow Vocabulary
-- **Hover lift** (`box-shadow: 0 12px 32px -12px rgb(15 22 19 / 0.18), 0 2px 6px -2px rgb(15 22 19 / 0.08)`): project cards on hover, paired with a 2px upward translate and a stronger border.
-- **Portrait ring** (`box-shadow: 0 0 0 1px #e2e7e4, 0 4px 12px -4px rgb(15 22 19 / 0.25)`): the 56px round hero portrait.
-- **Menu drop** (`box-shadow: 0 16px 24px -16px rgb(15 22 19 / 0.2)`): the mobile nav panel.
-- **Focus halo** (`box-shadow: 0 0 0 3px #e3f1eb`): form fields on focus.
+- **Hover lift** (`box-shadow: 0 12px 32px -12px rgb(28 25 21 / 0.18), 0 2px 6px -2px rgb(28 25 21 / 0.08)`): project cards on hover, paired with a 2px upward translate and a stronger border.
+- **Hero portrait**: the hover shadow, under the large 4:5 portrait in the hero's right column (below the text on phones).
+- **Menu drop** (`box-shadow: 0 16px 24px -16px rgb(28 25 21 / 0.2)`): the mobile nav panel.
+- **Focus halo** (`box-shadow: 0 0 0 3px #e3efe7`): form fields on focus.
 
 ### Named Rules
 **The Lift On Hover Rule.** Surfaces are flat at rest. A card earns its shadow only while hovered; nothing ships with a resting drop shadow.
 
 ## Shapes
 
-Three corner registers: full pills (999px) for every control a visitor presses (buttons, nav links, product pills, the menu toggle); 12px for containers (cards, form panel, facts panel, module images); 8px for inputs and messages, 6px for passive stack tags. The portrait is a circle. Borders are always 1px hairlines; covers are clipped to 16:9 inside their card.
+Three corner registers: full pills (999px) for every control a visitor presses (buttons, nav links, product pills, the menu toggle); 12px for containers (cards, form panel, facts panel, module images); 8px for inputs and messages, 6px for passive stack tags. The hero portrait is a 12px-radius 4:5 photo. Borders are always 1px hairlines; covers are clipped to 16:9 inside their card.
 
 ## Components
 
@@ -217,7 +217,7 @@ Confident, pill-shaped, ink-first.
 Accent-coloured, 600 weight, no underline at rest, underline on hover; a trailing arrow nudges 3px in its direction on hover. Used for "See the work", "Case study" and back links.
 
 ### Chips
-- **Product pill:** Mint Wash fill, Deep Ledger Green text, 0.8125rem 600, pill shape; darkens to `#cfe7dc` on hover. Each links to a live Cubix product page.
+- **Product pill:** Mint Wash fill, Deep Ledger Green text, 0.8125rem 600, pill shape; darkens to `#cfe3d6` on hover. Each links to a live Cubix product page.
 - **Stack tag:** no fill, Hairline border, muted 0.8125rem 500 text, 6px corners. Passive, never a link.
 
 ### Cards / Containers
@@ -235,23 +235,23 @@ Accent-coloured, 600 weight, no underline at rest, underline on hover; a trailin
 
 ### Navigation
 - **Top bar:** sticky, 64px, Paper Ground at 94% with a hairline below. Name left in ink 650; section links and the two profile buttons right.
-- **Links:** muted 0.9375rem 500 pill links; hover to ink; active (scrollspy or current page) is ink on a Sage Surface pill.
+- **Links:** muted 0.9375rem 500 pill links; hover to ink; active (scrollspy or current page) is ink on a Linen Surface pill.
 - **Mobile (below 992px):** a 44px round line toggle opens a full-width panel below the header with stacked 8px-cornered links and the profile buttons stretched side by side.
 
 ### Timeline Row (signature)
 A two-column row: a 9.5rem muted tabular date column, then the role title, muted employer line and a bulleted list with Strong Hairline markers. Rows are separated by hairlines. Publications reuse the same structure with Strong Hairline rules top and bottom.
 
 ### Project Cover (signature)
-Hand-drawn, text-free 800 by 450 SVG illustrations: one gradient field per project from the cover palette with a simplified white interface object at centre. They are the page's only source of colour and are never replaced with company screenshots or logos.
+Hand-drawn, text-free 800 by 450 SVG illustrations: one gradient field per project from the cover palette, carrying a large product-shot window (title-bar dots, soft tinted drop shadow) that sits fully inside the frame with a gradient margin on every side and shows that module's UI in abstract bars, chips and shapes, never text or numbers. Covers are never cropped: a fixed 16:9 box with `object-fit: contain`; the wide card insets its cover instead of stretching it. On card hover the image zooms 3.5%, which only trims gradient margin. They are the page's only source of colour and are never replaced with company screenshots or logos.
 
 ## Do's and Don'ts
 
 ### Do:
-- **Do** keep primary actions in Ink (`#0f1613`) pills and secondary actions in white line pills; the green accent is for links, focus and product pills.
+- **Do** keep primary actions in Ink (`#1c1915`) pills and secondary actions in white line pills; the green accent is for links, focus and product pills.
 - **Do** use the 12px corner for containers and full pills for anything pressable.
 - **Do** set every date and year range in the muted label style with tabular numerals.
-- **Do** separate sections with a 1px Hairline and alternate Paper Ground and Sage Surface bands.
-- **Do** let covers carry colour: one cover-palette gradient per project, white simplified UI shapes, no text.
+- **Do** separate sections with a 1px Hairline and alternate Paper Ground and Linen Surface bands.
+- **Do** let covers carry colour: one cover-palette gradient per project carrying a large product-shot window of that module's UI, fully in frame, abstract shapes only, no text or numbers.
 - **Do** keep hover motion small: 2px lift on cards, 3px arrow nudge, 1px press, 0.2 to 0.25s on `cubic-bezier(0.16, 1, 0.3, 1)`, all disabled under reduced motion.
 
 ### Don't:

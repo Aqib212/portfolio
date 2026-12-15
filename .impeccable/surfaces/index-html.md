@@ -19,7 +19,7 @@ OWN-WORLD: Light, near-white ground tinted faintly green-grey; near-black ink; o
 
 STORY: The visitor learns in one screen who this is (backend and API engineer, remote worldwide), sees four hotel modules running in named products, believes it because every card links to a live product page, and leaves through LinkedIn or GitHub.
 
-FIRST VIEWPORT: Top bar: name left, five section links, labelled LinkedIn and GitHub right. Below: small round portrait, the name as h1, "Backend & API engineer", one positioning sentence, the remote line, then two primary buttons LinkedIn and GitHub with a quiet "See the work" link. On desktop the top edge of the work grid shows below the fold line; on a 390px phone both profile buttons are visible without scrolling.
+FIRST VIEWPORT: Top bar: name left, five section links, labelled LinkedIn and GitHub right. Below, a two-column hero: left, the name as h1, "Backend & API engineer", one positioning sentence, the remote line, then two primary buttons LinkedIn and GitHub with a quiet "See the work" link; right, a large 4:5 portrait (below the text on phones). On desktop the top edge of the work grid shows below the fold line; on a 390px phone both profile buttons are visible without scrolling.
 
 FORM: standing exit (canon: conventional developer portfolio at Linear-grade product polish), seed:c906f3f1d50fc23b
 
